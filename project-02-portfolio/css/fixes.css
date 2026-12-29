@@ -1,0 +1,23 @@
+/* Load AFTER style.css */
+
+/* Entrance animations no longer lock transform, so button hover works */
+.bigword,
+.intro>* {
+    animation-fill-mode: backwards;
+}
+
+/* Hold hero animations until the intro screen leaves */
+.js:not(.ready) .bigword,
+.js:not(.ready) .intro>* {
+    animation-play-state: paused;
+}
+
+.theme-btn {
+    top: 0;
+    margin-top: 20px;
+}
+
+/* "Let's Connect" has no icon, so balance its padding */
+.about-text .cta {
+    padding: .75rem 1.4rem;
+}

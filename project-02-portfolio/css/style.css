@@ -246,15 +246,18 @@ a {
 
   transform: translateY(-3px);
   transition-property: width;
-  transition-duration: s;
+  transition-duration: 0s;
   transition-timing-function: ease;
   transition-delay: 0s;
 
-  transition: 
-  opacity 0.45s ease,
-  transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
-  visibility 0s linear 0.5s;
+    transition:
+    opacity 0.45s ease,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    visibility 0s linear 0.5s;
 }
+
 
 .progress-wrap.visible{
     opacity: 1;
@@ -263,10 +266,12 @@ a {
 
     transform: translateY(0);
 
-    transition:
-        opacity 0.5s ease,
-        transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
-        visibility 0s;
+   transition:
+    opacity 0.45s ease,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    visibility 0s; 
 }
 .progress-wrap svg.progress-circle{
     position: absolute;
@@ -294,33 +299,9 @@ a {
   transition: transform 0.3s ease;
 }
 
-/* .progress-wrap .progress-circle {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  transform: rotate(-90deg);
-  pointer-events: none;
-} */
-
-/* .progress-circle {
-  position: absolute;
-  inset: 0;
-  transform: rotate(-90deg);
-  overflow: visible;
-} */
-
-/* .progress-wrap .progress-circle path {
-    fill: none;
-    stroke: #e60b0b;
-    stroke-width: 4;
-    stroke-linecap: round;
-    transition: stroke-dashoffset 0.1s linear;
-} */
 
 .progress-wrap:hover {
   background: #ff304f;
-  /* color: #080808; */
   color: #ffffff;
   
 }
@@ -333,33 +314,11 @@ stroke: #080808;
   .progress-wrap {
     right: 18px;
     bottom: 18px;
-    /* width: 44px;
-    height: 44px; */
+    
   }
 }
 
-/* .progress-circle path {
-  stroke: #ff304f;
-  stroke-linecap: round;
-  transition: stroke-dashoffset 0.15s linear;
-} */
 
-
-
-
-
-/* .Logo img{
-    width: 100px;
-}
-img{
-    
-    max-width: 10%;
-    display: inline-block;
-}
-img, svg{
-    vertical-align: middle;
-    
-} */
 
 .logo img{
     width: 150px;
@@ -523,13 +482,7 @@ h1 {
 }
 
 
-/* .photo {
-    position: relative;
-    z-index: 1;
-    height: clamp(22rem, 46vw, 42rem);
-    animation: fadein 1.4s .3s both;
-    background: radial-gradient(circle at 50% 30%, #171717 0 13%, transparent 13.5%), radial-gradient(ellipse at 50% 105%, #171717 0 48%, transparent 48.5%) */
-/* } */
+
 
 .photo img {
     width: 100%;
@@ -1339,7 +1292,7 @@ footer {
 
 
 
-/* Scroll-to-top arrow symbol */
+
 .progress-wrap .scroll-arrow {
     position: relative;
     z-index: 10;
@@ -1372,8 +1325,3 @@ footer {
     scroll-behavior: smooth;
 }
 
-/* .scroll::.scroll-arrow(fixed){
-    content: '';
-    border: none;
-    background-color
-} */

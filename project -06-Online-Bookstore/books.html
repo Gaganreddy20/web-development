@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelf Life Books</title>
+  <link rel="stylesheet" href="css-bookSelection/style.css">
+  <script src="js-bookSelection/app.js" defer></script>
+</head>
+
+<body>
+  
+  <header>
+    <h1>Shelf Life Books</h1>
+    <a href="#" class="cart-link">
+      <span class="cart-icon">🛒</span>
+      <span><sup id="count">(0)</sup></span>
+    </a>
+    <!-- <a href="#"> 
+      <span><img src="images/shopping-bag.png" alt=""></span><span id="count">0</span></a> -->
+  </header>
+  <main>
+    <section aria-label="Catalog">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search title or author" aria-label="Search">
+        <select id="genre" aria-label="Genre">
+          <option value="">All genres</option>
+        </select>
+        <select id="sort" aria-label="Sort">
+          <option value="title">Title A–Z</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+      <p id="status">Loading books…</p>
+      <div id="books" class="grid"></div>
+    </section>
+    <aside id="cart">
+      <h2>Your cart</h2>
+      <ul id="items"></ul>
+      <p>Total: <strong id="total">₹0</strong></p>
+      <form id="checkout">
+        <label>Name <input name="name" required minlength="2"></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Phone <input name="phone" required pattern="[0-9]{10}" title="10 digits"></label>
+        <label>Address <textarea name="address" required minlength="10"></textarea></label>
+        <button>Place order</button>
+      </form>
+      <p id="message" role="status"></p>
+    </aside>
+  </main>
+</body>
+
+</html>
